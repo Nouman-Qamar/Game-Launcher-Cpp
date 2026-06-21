@@ -1,0 +1,12 @@
+=== GAME INSTRUCTIONS ===
+
+QUIZ GAME:
+- Two players take turns answering multiple-choice questions.
+- Each correct answer scores a point. Most points wins!
+
+HANGMAN GAME:
+- Guess the hidden word letter by letter before running out of attempts.
+
+BRICK BREAKER:
+- Bounce the ball off the paddle to break all the bricks.
+- Three difficulty levels: Easy, Medium, Hard.
